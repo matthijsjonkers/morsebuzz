@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "notes": "Trilt een bericht, dan lichtte alleen de morse mee op — teken voor teken, in een gekleurd blokje. De tekst erboven bleef stil staan. Nu loopt die tekst mee: hetzelfde blokje schuift door de letters, op hetzelfde moment als in de morse. Zo zie je letter en ritme tegelijk oplichten, in de inbox, in het logboek (tekststand) en in het testvak. Het is de tekst zoals hij gecodeerd is — hoofdletters, met de afzender erbij en afgekapt op de maximale lengte — want alleen zo staat elke letter op dezelfde plek als in de morse. Zodra het bericht uitgetrild is, staat de gewone tekst er weer.",
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "notes": "Onder de instellingen staat een nieuwe lijst: Van wie trilt het? Elke chat die langskomt krijgt daar een vinkje. Uitgevinkt betekent: het bericht komt gewoon binnen, maar er trilt niets. Dat is de fijnmazige versie van Groepen overslaan — die geldt voor alle groepen tegelijk, een vinkje voor precies die ene groepschat of die ene collega. De lijst vult zich vanzelf: een naam verschijnt zodra er een bericht uit die chat binnenkomt, en ook zodra het scherm ziet dat de chat nu in je meldingenbalk staat. Bij een groep geldt het vinkje voor de hele groep, bij een persoonlijk gesprek voor die persoon. De namen worden bewaard zodat de vinkjes een herstart overleven — alleen namen, geen berichten, en met Lijst wissen meteen weg.",
   "downloadUrl": "https://github.com/matthijsjonkers/morsebuzz/releases/latest/download/MorseBuzz.apk"
 }
