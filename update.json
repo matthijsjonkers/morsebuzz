@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "notes": "Onder de instellingen staat een nieuwe lijst: Van wie trilt het? Elke chat die langskomt krijgt daar een vinkje. Uitgevinkt betekent: het bericht komt gewoon binnen, maar er trilt niets. Dat is de fijnmazige versie van Groepen overslaan — die geldt voor alle groepen tegelijk, een vinkje voor precies die ene groepschat of die ene collega. De lijst vult zich vanzelf: een naam verschijnt zodra er een bericht uit die chat binnenkomt, en ook zodra het scherm ziet dat de chat nu in je meldingenbalk staat. Bij een groep geldt het vinkje voor de hele groep, bij een persoonlijk gesprek voor die persoon. De namen worden bewaard zodat de vinkjes een herstart overleven — alleen namen, geen berichten, en met Lijst wissen meteen weg.",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "notes": "In de lijst Van wie trilt het? is een groep nu open te klappen. Daaronder staat iedereen van wie er in die groep een bericht voorbijkwam, elk met een eigen vinkje. Zo kun je de drukke deelnemer uitzetten en de twee die er echt toe doen laten trillen, zonder de hele groep te dempen. Staat de groep zelf uitgevinkt, dan zeggen de vinkjes erbinnen niets meer; dat is dan al beslist. De namen komen er vanzelf bij zodra iemand iets stuurt, en worden net als de chatnamen bewaard — alleen namen, geen berichten, en met Lijst wissen meteen weg.",
   "downloadUrl": "https://github.com/matthijsjonkers/morsebuzz/releases/latest/download/MorseBuzz.apk"
 }
